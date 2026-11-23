@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex">
+  <title>Vahan Lorry Showroom</title>
+  <meta name="description" content="Vahan by Tejoratech: fleet accounts for lorry owners. Diesel, tyres, driver pay, trip rent, factory dues and vehicle papers, for every lorry, on your phone." />
+  <meta name="theme-color" content="#050b1d" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top" id="top">
+    <a class="brand" href="#story" aria-label="Vahan by Tejoratech, back to top">
+      <span class="mark" aria-hidden="true">V</span>
+      <span class="bname">Vahan</span>
+      <span class="by">by Tejoratech</span>
+    </a>
+    <nav class="top-nav" aria-label="Account">
+      <a class="signin" href="https://vahan.tejoratech.com/">Sign in</a>
+      <a class="btn btn-sm" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+    </nav>
+    <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+  </header>
+
+  <main>
+    <section id="story" class="story" aria-label="Tour of a lorry and what Vahan records for each part">
+      <div class="stage" id="stage">
+        <div class="studio-bg" aria-hidden="true"></div>
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="no-gl-note" id="noGl" hidden>
+          <p>Your browser could not show the 3D lorry, but the tour still works. Scroll down to read each step and watch the real app.</p>
+        </div>
+        <div class="hotspots" id="hotspots"></div>
+
+        <nav class="stepper" id="stepper" aria-label="Tour steps">
+          <button type="button" data-go="1"><b>1</b><span>Diesel</span></button>
+          <button type="button" data-go="2"><b>2</b><span>Tyres</span></button>
+          <button type="button" data-go="3"><b>3</b><span>Driver</span></button>
+          <button type="button" data-go="4"><b>4</b><span>Trips</span></button>
+          <button type="button" data-go="5"><b>5</b><span>Dues</span></button>
+          <button type="button" data-go="6"><b>6</b><span>Papers</span></button>
+          <button type="button" data-go="7"><b>&#10003;</b><span>Total</span></button>
+        </nav>
+
+        <div class="captions">
+          <article class="cap cap-intro on" data-beat="0">
+            <p class="kicker">Accounts app for lorry owners</p>
+            <h1>Every part of your lorry.<br /><em>Every rupee.</em></h1>
+            <p class="lede">Diesel, tyres, repairs, tolls, driver pay, trip rent, factory dues and vehicle papers. Vahan keeps the accounts of each lorry, on your phone.</p>
+            <p class="te" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.<span lang="en">Lorries on the road. Accounts on your phone.</span></p>
+            <div class="ctas">
+              <a class="btn" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+              <a class="btn btn-ghost" href="https://vahan.tejoratech.com/app">Android app</a>
+            </div>
+            <p class="howto"><i aria-hidden="true"></i>This is <strong>Lorry 07</strong> on a turntable. Each glowing dot is one thing Vahan writes down for you. Scroll down, or tap a dot, to see it in the real app.</p>
+          </article>
+
+          <article class="cap" data-beat="1">
+            <p class="kicker">Step 1 of 6 &middot; The fuel tank</p>
+            <h2>Diesel: every fill, with the bill photo</h2>
+            <p>When the tank is filled, enter the litres and the amount, and take a photo of the pump bill. A paper slip gets lost. The photo stays in Vahan.</p>
+            <p class="why">Why it matters: diesel is the biggest cost of a lorry. Now you see it for every lorry, every month.</p>
+          </article>
+
+          <article class="cap" data-beat="2">
+            <p class="kicker">Step 2 of 6 &middot; The tyres</p>
+            <h2>Tyres, repairs and tolls</h2>
+            <p>New tyre, puncture, mechanic bill, toll gate. Write each one down in a few taps, against the right lorry.</p>
+            <p class="why">Why it matters: small costs add up. You can see which lorry costs the most to keep running.</p>
+          </article>
+
+          <article class="cap" data-beat="3">
+            <p class="kicker">Step 3 of 6 &middot; The driver's door</p>
+            <h2>Driver pay and advances</h2>
+            <p>Note the salary and every advance you give the driver. Vahan keeps a running balance for each driver.</p>
+            <p class="why">Why it matters: at month end you settle from one clear list, not from memory.</p>
+          </article>
+
+          <article class="cap" data-beat="4">
+            <p class="kicker">Step 4 of 6 &middot; The cargo body</p>
+            <h2>Trip bookings and rent</h2>
+            <p>For each trip: from where, to where, for which party, and the rent agreed. Lorry 07 ran 22 trips this month.</p>
+            <p class="why">Why it matters: every trip is written down, so no rent is forgotten.</p>
+          </article>
+
+          <article class="cap" data-beat="5">
+            <p class="kicker">Step 5 of 6 &middot; Back of the load</p>
+            <h2>Factory dues: who still owes you</h2>
+            <p>Factories and parties often pay late. Vahan shows how much each one still owes you, trip by trip.</p>
+            <p class="why">Why it matters: you can ask for the money before you send the lorry to load again.</p>
+          </article>
+
+          <article class="cap" data-beat="6">
+            <p class="kicker">Step 6 of 6 &middot; Windscreen and number plate</p>
+            <h2>Vehicle papers: know before they expire</h2>
+            <p>Insurance, permit and fitness dates are kept for each lorry. Vahan reminds you before they run out.</p>
+            <p class="why">Why it matters: no fine, and no lorry stopped on the road because a paper expired.</p>
+          </article>
+
+          <article class="cap cap-sum" data-beat="7">
+            <p class="kicker">All of it, added up for you</p>
+            <h2>Lorry 07 &middot; this month</h2>
+            <dl class="sum" id="sum">
+              <div><dt>Trips</dt><dd data-n="22" data-d="0">22</dd></div>
+              <div><dt>Rent earned</dt><dd data-n="74000" data-d="0" data-r="1">&#8377;74,000</dd></div>
+              <div class="minus"><dt>Diesel</dt><dd data-n="37886.83" data-d="2" data-r="1" data-m="1">&minus; &#8377;37,886.83</dd></div>
+              <div class="minus"><dt>Repairs</dt><dd data-n="12350" data-d="0" data-r="1" data-m="1">&minus; &#8377;12,350</dd></div>
+              <div class="bal"><dt>Balance</dt><dd data-n="23763.17" data-d="2" data-r="1">&#8377;23,763.17</dd></div>
+            </dl>
+            <p class="sum-note">Rent minus diesel and repairs. Send this report as Excel or on WhatsApp.</p>
+            <div class="ctas">
+              <a class="btn" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+              <a class="btn btn-ghost" href="https://vahan.tejoratech.com/app">Android app</a>
+            </div>
+            <p class="fine">Example: figures taken from one Vahan monthly report, shown as an illustration.</p>
+          </article>
+        </div>
+
+        <figure class="phone" id="phone" aria-live="polite">
+          <div class="phone-frame">
+            <video id="phoneVideo" muted playsinline loop preload="none" aria-label="Screen recording of the Vahan app"></video>
+            <button type="button" class="play" id="playBtn" hidden aria-label="Play the app clip"></button>
+          </div>
+          <figcaption><span id="phoneLabel">Real app screen</span><small>Real Vahan app. Names blurred.</small></figcaption>
+        </figure>
+
+        <a class="scroll-cue" href="#start" id="skip">
+          <span class="mouse" aria-hidden="true"></span>
+          <span>Scroll to walk around the lorry</span>
+          <span class="skip">or skip the tour</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="start" class="cta">
+      <div class="cta-inner">
+        <p class="kicker">Free for 7 days</p>
+        <h2>Know what each lorry really earns.</h2>
+        <p class="te big" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+        <p class="cta-lede">Write it down when it happens. At month end, Vahan adds it up for you, lorry by lorry.</p>
+        <div class="ctas center">
+          <a class="btn btn-lg" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+          <a class="btn btn-ghost btn-lg" href="https://vahan.tejoratech.com/app">Android app</a>
+        </div>
+        <ul class="facts">
+          <li><b>Trips &amp; rent</b><span>Every booking and the rent agreed.</span></li>
+          <li><b>Diesel</b><span>Each fill, with a photo of the bill.</span></li>
+          <li><b>Tyres, repairs, tolls</b><span>Every running cost, per lorry.</span></li>
+          <li><b>Driver pay</b><span>Salary, advances and the balance.</span></li>
+          <li><b>Factory dues</b><span>Who still owes you, and how much.</span></li>
+          <li><b>Papers expiry</b><span>Insurance, permit, fitness reminders.</span></li>
+          <li><b>Reports</b><span>Send to Excel or WhatsApp.</span></li>
+          <li><b>English + <span lang="te">తెలుగు</span></b><span>On the web and on Android.</span></li>
+        </ul>
+        <p class="honest">Vahan is for accounts only. It does not track where your lorry is.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Vahan by Tejoratech</span>
+    <a href="https://vahan.tejoratech.com/">Sign in</a>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

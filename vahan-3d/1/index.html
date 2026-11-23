@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Vahan — Inside the app</title>
+<meta name="description" content="Vahan by Tejoratech: lorry accounts app for trips, rent, diesel, repairs, driver pay and factory dues. English and Telugu.">
+<meta name="theme-color" content="#050b1d">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="hdr">
+  <a class="brand" href="#top" aria-label="Vahan by Tejoratech">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5fd0"/><stop offset="1" stop-color="#0f2c6e"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M8 9.5h4.2L16 20l3.8-10.5H24L18.2 24h-4.4z" fill="#fff"/><circle cx="24.5" cy="23.5" r="2.6" fill="#f5a01a"/></svg>
+    <span class="bn">Vahan</span><span class="by">by Tejoratech</span>
+  </a>
+  <nav class="hnav">
+    <a class="signin" href="https://vahan.tejoratech.com/">Sign in</a>
+    <a class="btn btn-o btn-sm" href="https://vahan.tejoratech.com/trial"><span class="lg-only">Start 7-day free trial</span><span class="sm-only">Free trial</span></a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="story" aria-label="A guided look inside the Vahan app">
+    <div class="stage">
+      <div class="bg" aria-hidden="true"></div>
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <div class="pills" aria-hidden="true"></div>
+      <div class="bar" aria-hidden="true"><i></i></div>
+
+      <div class="caps">
+        <!-- 0 hero -->
+        <article class="cap hero on" data-ch="0">
+          <p class="k">Lorry accounts app · Web + Android</p>
+          <h1>Every lorry’s money, on one clear screen.</h1>
+          <p class="te" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+          <p class="tr">“Lorries on the road. Accounts on your phone.”</p>
+          <p class="lead">Write each trip, diesel bill and driver payment once. Vahan adds it all up and shows you what you earned, what you spent and who still owes you.</p>
+          <div class="ctas">
+            <a class="btn btn-o" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+            <a class="btn btn-g" href="https://vahan.tejoratech.com/app">Android app</a>
+          </div>
+          <p class="hint"><span></span>Scroll — we will open the app up for you</p>
+          <figure class="shot"><img data-src="../p/home-en.jpg" alt="Vahan home screen in English" width="360" height="640"></figure>
+        </article>
+
+        <!-- 1 real app -->
+        <article class="cap" data-ch="1">
+          <p class="k">Step 1 · The real app</p>
+          <h2>This is Vahan’s real home screen.</h2>
+          <p>The phone is playing a real recording of the app. It is the first screen a lorry owner sees each morning. Keep scrolling and we will pull it apart, one piece at a time.</p>
+          <p class="note">Numbers come from a demo account, shown for illustration. Names are blurred.</p>
+          <figure class="shot"><img data-src="../p/home.jpg" alt="Vahan home screen recording" width="360" height="640"></figure>
+        </article>
+
+        <!-- 2 explode -->
+        <article class="cap" data-ch="1">
+          <p class="k">Step 2 · Pulled apart</p>
+          <h2>Four cards. Four everyday questions.</h2>
+          <ol class="qs">
+            <li><b>1</b>Did my lorries make money this month?</li>
+            <li><b>2</b>Which factories still owe me?</li>
+            <li><b>3</b>How many lorries and drivers are working?</li>
+            <li><b>4</b>Where did my money go?</li>
+          </ol>
+          <p class="note">Demo numbers, for illustration.</p>
+        </article>
+
+        <!-- 3 balance -->
+        <article class="cap" data-ch="1">
+          <p class="k">Card 1 · Balance this month</p>
+          <h2>Did you make money this month?</h2>
+          <p>Vahan takes the <b>rent you earned</b> and subtracts diesel, repairs, tyres, loading and tolls. What is left is your balance.</p>
+          <div class="sum">
+            <span>Rent <b>₹16,33,500</b></span><span class="op">−</span><span>Expenses <b>₹10,89,131.84</b></span><span class="op">=</span><span class="hl">Balance <b>₹5,44,368.16</b></span>
+          </div>
+          <p class="small">The orange bar shows expenses are 67% of rent. Also here: 180 trips and ₹2,34,000 advance already received.</p>
+          <p class="note">Demo numbers, for illustration.</p>
+        </article>
+
+        <!-- 4 due -->
+        <article class="cap" data-ch="1">
+          <p class="k">Card 2 · Due from factories</p>
+          <h2>Who still owes you money?</h2>
+          <p><b class="big">₹7,92,700</b> is still to be collected from the factories you carried loads for. Tap <b>Factories</b> to see each factory’s pending amount — no more searching old notebooks.</p>
+          <p class="note">Demo numbers, for illustration.</p>
+        </article>
+
+        <!-- 5 vehicles -->
+        <article class="cap" data-ch="1">
+          <p class="k">Card 3 · Vehicles and drivers</p>
+          <h2>Your fleet at a glance.</h2>
+          <p><b class="big">11</b> lorries and <b class="big">12</b> drivers are active. Every trip, diesel bill and payment is linked to a lorry, so each vehicle has its own account.</p>
+          <p class="note">Demo numbers, for illustration.</p>
+        </article>
+
+        <!-- 6 costs -->
+        <article class="cap" data-ch="1">
+          <p class="k">Card 4 · Costs and payments</p>
+          <h2>Where did the money go?</h2>
+          <p>Diesel is the biggest cost at <b>₹9,15,071.84</b>. Then repairs <b>₹1,29,560</b> and loading <b>₹44,500</b>. Tyres: <b>₹0</b> this month. Each entry you add lands in the right box by itself.</p>
+          <p class="note">Demo numbers, for illustration.</p>
+        </article>
+
+        <!-- 7 reassemble -->
+        <article class="cap" data-ch="1">
+          <p class="k">Step 3 · Back together</p>
+          <h2>The whole month, on one screen.</h2>
+          <p>All four cards sit on the home screen. Open Vahan in the morning and you know where your business stands — before the first lorry leaves.</p>
+          <figure class="shot"><img data-src="../p/home-en.jpg" alt="Vahan home screen" width="360" height="640"></figure>
+        </article>
+
+        <!-- 8 diesel -->
+        <article class="cap" data-ch="2">
+          <p class="k">Daily work · Diesel</p>
+          <h2>Add diesel with the bill photo.</h2>
+          <p>Pick the lorry, type litres and amount, and snap the bill. The cost goes to that lorry’s account and the photo is saved for later.</p>
+          <figure class="shot"><img data-src="../p/diesel.jpg" alt="Adding diesel in Vahan" width="360" height="640"></figure>
+        </article>
+
+        <!-- 9 driver -->
+        <article class="cap" data-ch="3">
+          <p class="k">Daily work · Drivers</p>
+          <h2>Pay drivers, see advances.</h2>
+          <p>Record salary and advances for each driver. Vahan shows what is already paid and what is still pending — no arguments at month end.</p>
+          <figure class="shot"><img data-src="../p/driver.jpg" alt="Driver payments in Vahan" width="360" height="640"></figure>
+        </article>
+
+        <!-- 10 reports -->
+        <article class="cap" data-ch="4">
+          <p class="k">Month end · Reports</p>
+          <h2>Reports to Excel &amp; WhatsApp.</h2>
+          <p>Get a month report for each lorry or factory. Download it to Excel or share it on WhatsApp with your accountant or partner.</p>
+          <figure class="shot"><img data-src="../p/reports.jpg" alt="Reports in Vahan" width="360" height="640"></figure>
+        </article>
+
+        <!-- 11 telugu -->
+        <article class="cap" data-ch="5">
+          <p class="k">Your language</p>
+          <h2>Whole app in <span lang="te">తెలుగు</span>.</h2>
+          <p>Switch between English and Telugu any time. Every screen, button and report changes — so your manager and drivers can use it too.</p>
+          <p class="te sm" lang="te">మీ లెక్కలు, మీ భాషలో.</p>
+          <figure class="shot"><img data-src="../p/telugu.jpg" alt="Vahan in Telugu" width="360" height="640"></figure>
+        </article>
+      </div>
+
+      <nav class="rail" aria-label="Chapters">
+        <button data-go="0" data-ch="0">Start</button>
+        <button data-go="2" data-ch="1">Inside the app</button>
+        <button data-go="8" data-ch="2">Diesel</button>
+        <button data-go="9" data-ch="3">Drivers</button>
+        <button data-go="10" data-ch="4">Reports</button>
+        <button data-go="11" data-ch="5" lang="te">తెలుగు</button>
+      </nav>
+    </div>
+  </section>
+
+  <section class="cta" id="trial">
+    <div class="cta-in">
+      <p class="k">Try it free for 7 days</p>
+      <h2>See your own lorries’ numbers this week.</h2>
+      <p class="te" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+      <div class="ctas center">
+        <a class="btn btn-o btn-lg" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+        <a class="btn btn-g btn-lg" href="https://vahan.tejoratech.com/app">Android app</a>
+      </div>
+      <p class="plans">Plans from 3 months · Works on web and Android · English and <span lang="te">తెలుగు</span></p>
+      <ul class="chips">
+        <li>Trips &amp; rent</li><li>Diesel with bill photo</li><li>Repairs &amp; tyres</li><li>Tolls &amp; loading</li>
+        <li>Driver pay &amp; advances</li><li>Factory dues</li><li>Vehicle papers expiry</li><li>Excel &amp; WhatsApp reports</li>
+      </ul>
+      <p class="signin2">Already using Vahan? <a href="https://vahan.tejoratech.com/">Sign in</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <p><b>Vahan</b> by Tejoratech — accounting for lorry owners. Vahan is an accounts app: it needs no GPS device and does not track location.</p>
+  <p class="note">Screens are real recordings of the app using a demo account. Numbers are for illustration.</p>
+</footer>
+</body>
+</html>

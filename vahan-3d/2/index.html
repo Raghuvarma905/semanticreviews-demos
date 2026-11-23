@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex">
+  <title>Vahan — From the register to your phone</title>
+  <meta name="description" content="Vahan keeps the accounts for your lorries: trips, rent, diesel, tolls, driver advances and factory dues. In English and Telugu, on web and Android." />
+  <meta name="theme-color" content="#0b1a40" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top" id="top">
+    <a class="brand" href="#">
+      <span class="mark" aria-hidden="true">V</span>
+      <span class="brand-text"><strong>Vahan</strong> <span>by Tejoratech</span></span>
+    </a>
+    <nav class="top-actions">
+      <a class="signin" href="https://vahan.tejoratech.com/">Sign in</a>
+      <a class="btn btn-sm btn-orange" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="story" id="story" aria-label="From the paper register to the Vahan app">
+      <div class="stage" id="stage">
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <div class="vignette" aria-hidden="true"></div>
+        <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+        <div class="caps">
+          <article class="cap cap-hero" data-range="0,0.062" data-fig="register">
+            <p class="eyebrow"><span class="dot warm"></span>The old way</p>
+            <h1>From the register<br />to your phone.</h1>
+            <p class="lead">Every night, lorry owners add up trips, rent and diesel in a notebook like this one. Vahan does that adding for you, on your phone.</p>
+            <div class="cta-row">
+              <a class="btn btn-orange" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+              <a class="btn btn-ghost" href="https://vahan.tejoratech.com/app">Android app</a>
+            </div>
+            <p class="scroll-hint"><span class="mouse" aria-hidden="true"></span>Scroll slowly to see how it works</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap" data-range="0.074,0.212" data-fig="pages">
+            <p class="eyebrow"><span class="dot warm"></span>Step 1 · The old way</p>
+            <h2>Turning pages to find one trip</h2>
+            <p>Want to know what Lorry 07 earned on 12 Nov? In a register you flip page after page, and one wrong total spoils the month.</p>
+            <p class="note">Register pages shown here are an illustration.</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap" data-range="0.222,0.296" data-fig="phone:home">
+            <p class="eyebrow"><span class="dot blue"></span>Step 2 · Meet Vahan</p>
+            <h2>The same register, on your phone</h2>
+            <p>This is the real Vahan app. It keeps every lorry, trip and payment in one place, and it does the adding for you.</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap cap-ledger" data-range="0.304,0.556" data-fig="phone:home">
+            <p class="eyebrow"><span class="dot blue"></span>Step 3 · Entry by entry</p>
+            <h2>Handwritten lines become clean records</h2>
+            <p class="live" id="live">Watch each line leave the page and go into Vahan.</p>
+            <div class="ledger" id="ledger">
+              <div class="lg-head"><span>Trip profit · Lorry 07 · 12 Nov</span></div>
+              <ul>
+                <li data-i="0"><span>Rent</span><b class="in">+ ₹14,500</b></li>
+                <li data-i="1"><span>Diesel</span><b class="out">− ₹7,500</b></li>
+                <li data-i="2"><span>Toll</span><b class="out">− ₹860</b></li>
+              </ul>
+              <div class="lg-total"><span>Trip profit</span><strong id="profit">₹0</strong></div>
+              <p class="lg-adv" data-i="3">Driver advance ₹2,000 → saved in Ravi’s account</p>
+            </div>
+            <p class="note">Sample entries, for illustration.</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap" data-range="0.566,0.676" data-fig="phone:daycheck">
+            <p class="eyebrow"><span class="dot blue"></span>Step 4 · Close the book</p>
+            <h2>No more adding pages at night</h2>
+            <p>Vahan keeps the totals for every lorry, every driver and every factory. You only write what happened. The sums are always right.</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap" data-range="0.686,0.796" data-fig="phone:reports">
+            <p class="eyebrow"><span class="dot orange"></span>Step 5 · Reports</p>
+            <h2>Monthly report in one tap</h2>
+            <p>See each lorry’s month: trips, rent, diesel, repairs and balance. Download it to Excel or send it on WhatsApp to your partner or accountant.</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap" data-range="0.806,0.9" data-fig="phone:telugu">
+            <p class="eyebrow"><span class="dot orange"></span>Step 6 · Your language</p>
+            <h2>The whole app in Telugu</h2>
+            <p class="te" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+            <p>“Lorries on the road. Accounts on your phone.” Switch between English and Telugu any time.</p>
+            <figure class="fig"></figure>
+          </article>
+
+          <article class="cap cap-cta" data-range="0.91,1.01">
+            <p class="eyebrow"><span class="dot orange"></span>Your turn</p>
+            <h2>Close the register.<br />Open Vahan.</h2>
+            <p>Try it free for 7 days with your own lorries. Works on the web and on Android.</p>
+            <div class="cta-row">
+              <a class="btn btn-orange" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+              <a class="btn btn-ghost" href="https://vahan.tejoratech.com/app">Android app</a>
+            </div>
+          </article>
+        </div>
+        <p class="gl-note" id="glNote" hidden>3D view is not available on this device, so you are seeing the simple version.</p>
+      </div>
+    </section>
+
+    <section class="band numbers" id="numbers">
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot blue"></span>From one real Vahan account</p>
+        <h2>What a fleet looks like when the app does the sums</h2>
+        <p class="sub">Real totals from a fleet using Vahan this month. Names and plates are hidden.</p>
+        <div class="stats">
+          <div class="stat big"><span>Balance this month</span><strong>₹5,44,368.16</strong></div>
+          <div class="stat"><span>Rent earned</span><strong>₹16,33,500</strong></div>
+          <div class="stat"><span>Expenses</span><strong>₹10,89,131.84</strong></div>
+          <div class="stat"><span>Trips</span><strong>180</strong></div>
+          <div class="stat"><span>Due from factories</span><strong>₹7,92,700</strong></div>
+          <div class="stat"><span>Active vehicles · drivers</span><strong>11 · 12</strong></div>
+        </div>
+        <div class="report">
+          <div class="report-head">
+            <div>
+              <p class="eyebrow small">Monthly report</p>
+              <h3>Lorry 07</h3>
+            </div>
+            <span class="chips"><span>Excel</span><span>WhatsApp</span></span>
+          </div>
+          <dl>
+            <div><dt>Trips</dt><dd>22</dd></div>
+            <div><dt>Rent</dt><dd>₹74,000</dd></div>
+            <div><dt>Diesel</dt><dd>− ₹37,886.83</dd></div>
+            <div><dt>Repairs</dt><dd>− ₹12,350</dd></div>
+            <div class="total"><dt>Balance</dt><dd>₹23,763.17</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band features" id="features">
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot orange"></span>Everything the register did, and more</p>
+        <h2>One place for all your lorry accounts</h2>
+        <ul class="grid">
+          <li><b>Trips &amp; rent</b><span>Every trip with its rent, by lorry and by factory.</span></li>
+          <li><b>Diesel, tolls, tyres</b><span>Every expense saved against the right lorry.</span></li>
+          <li><b>Repairs</b><span>Know what each lorry costs you to keep running.</span></li>
+          <li><b>Driver pay &amp; advances</b><span>See what each driver was paid and still owes.</span></li>
+          <li><b>Factory dues</b><span>Which factory owes you, and how much.</span></li>
+          <li><b>Vehicle papers</b><span>Reminders before insurance, permit or fitness expire.</span></li>
+          <li><b>Reports</b><span>Monthly reports to Excel or WhatsApp in one tap.</span></li>
+          <li><b>English &amp; Telugu</b><span>Use the app in the language you like.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band final" id="final">
+      <div class="wrap final-inner">
+        <p class="te" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+        <h2>Lorries on the road.<br />Accounts on your phone.</h2>
+        <p class="sub">7-day free trial. Web and Android. No register needed.</p>
+        <div class="cta-row center">
+          <a class="btn btn-orange btn-lg" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+          <a class="btn btn-ghost btn-lg" href="https://vahan.tejoratech.com/app">Android app</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <span><strong>Vahan</strong> by Tejoratech · Accounts for lorry owners</span>
+      <a href="https://vahan.tejoratech.com/">Sign in</a>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

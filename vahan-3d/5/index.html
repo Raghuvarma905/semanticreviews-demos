@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex">
+    <title>Vahan — Fly through the app</title>
+    <meta
+      name="description"
+      content="Vahan by Tejoratech: trips, rent, diesel, repairs, driver pay, factory dues, vehicle papers and reports for Indian lorry owners."
+    />
+    <meta name="theme-color" content="#050b1f" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="https://vahan.tejoratech.com/" aria-label="Vahan by Tejoratech">
+        <span class="mark" aria-hidden="true">V</span>
+        <span class="brand-text"><b>Vahan</b> <small>by Tejoratech</small></span>
+      </a>
+      <nav class="top-actions">
+        <button class="chap-btn" id="chapBtn" type="button" aria-expanded="false" aria-controls="chapPanel">
+          <span class="chap-btn-ico" aria-hidden="true"></span><span>Chapters</span>
+        </button>
+        <a class="signin" href="https://vahan.tejoratech.com/">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+      </nav>
+    </header>
+
+    <!-- Chapter list (jumps the camera) -->
+    <div class="chap-panel" id="chapPanel" hidden>
+      <p class="chap-panel-title">Jump to a screen</p>
+      <ol class="chap-list" id="chapList"></ol>
+    </div>
+
+    <!-- 3D stage -->
+    <div class="stage" id="stage" aria-hidden="true">
+      <canvas id="gl"></canvas>
+      <div class="vignette"></div>
+    </div>
+
+    <!-- Fixed overlays driven by scroll -->
+    <div class="overlay" id="overlay">
+      <section class="hero" id="hero">
+        <p class="eyebrow"><span class="dot"></span>The real Vahan app. No mock-ups.</p>
+        <h1>Every rupee your lorries earn and spend, <em>on one phone.</em></h1>
+        <p class="telugu" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+        <p class="telugu-en">Lorries on the road. Accounts on your phone.</p>
+        <p class="hero-lead">
+          Vahan is a simple accounts app for lorry owners. Scroll down and we will fly past 10 real
+          screens, one by one, and say in plain words what each one does for you.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+          <a class="btn btn-ghost" href="https://vahan.tejoratech.com/app">Android app</a>
+        </div>
+        <p class="scroll-hint"><span class="mouse" aria-hidden="true"></span>Scroll to start the tour</p>
+      </section>
+
+      <section class="cap" id="cap" aria-live="polite">
+        <p class="cap-kicker"><span id="capNum">1 / 10</span><span class="sep"></span><span id="capTag">Month</span></p>
+        <h2 id="capTitle">Your whole month at a glance</h2>
+        <p id="capBody"></p>
+        <p class="cap-why"><b>Why it matters:</b> <span id="capWhy"></span></p>
+      </section>
+
+      <p class="transit" id="transit"><span class="transit-arrow" aria-hidden="true"></span><span id="transitText">Flying to the next screen</span></p>
+
+      <section class="finale" id="finale">
+        <p class="eyebrow"><span class="dot"></span>All 10 screens together</p>
+        <h2>One simple app for your whole lorry business.</h2>
+        <p>
+          Trips, rent, diesel, repairs, tolls, tyres, driver pay, factory dues, vehicle papers and
+          reports. On the web and on Android, in English or <span lang="te">తెలుగు</span>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+          <a class="btn btn-ghost" href="https://vahan.tejoratech.com/app">Android app</a>
+        </div>
+      </section>
+
+      <nav class="rail" id="rail" aria-label="Tour progress">
+        <p class="rail-count"><b id="railNow">01</b><span>/ 10</span></p>
+        <ol id="railList"></ol>
+      </nav>
+      <div class="mbar" id="mbar" aria-hidden="true"><i id="mbarFill"></i></div>
+    </div>
+
+    <!-- Scroll track that drives the camera -->
+    <main id="track" class="track"></main>
+
+    <!-- Static fallback (no WebGL / reduced motion) -->
+    <section class="static" id="static" hidden>
+      <div class="static-hero">
+        <p class="eyebrow"><span class="dot"></span>The real Vahan app. No mock-ups.</p>
+        <h1>Every rupee your lorries earn and spend, <em>on one phone.</em></h1>
+        <p class="telugu" lang="te">లారీలు రోడ్డు మీద. లెక్కలు మీ ఫోన్‌లో.</p>
+        <p class="telugu-en">Lorries on the road. Accounts on your phone.</p>
+        <p class="hero-lead">Here are 10 real screens from the app, with what each one does for you.</p>
+      </div>
+      <ol class="static-list" id="staticList"></ol>
+    </section>
+
+    <section class="end" id="end">
+      <div class="end-inner">
+        <h2>Try Vahan free for 7 days.</h2>
+        <p>
+          Add your lorries, book your first trip and see this month's balance today. Works on the
+          web and on Android, in English and <span lang="te">తెలుగు</span>.
+        </p>
+        <ul class="ticks">
+          <li>7-day free trial</li>
+          <li>Web + Android</li>
+          <li>English + <span lang="te">తెలుగు</span></li>
+          <li>Excel and WhatsApp reports</li>
+        </ul>
+        <div class="cta-row center">
+          <a class="btn btn-primary btn-lg" href="https://vahan.tejoratech.com/trial">Start 7-day free trial</a>
+          <a class="btn btn-ghost btn-lg" href="https://vahan.tejoratech.com/app">Android app</a>
+        </div>
+        <p class="small">Already using Vahan? <a href="https://vahan.tejoratech.com/">Sign in</a></p>
+      </div>
+      <footer class="foot">
+        <span>Vahan by Tejoratech</span>
+        <span>Accounts for lorry owners: trips, rent, diesel, repairs, driver pay, factory dues, papers.</span>
+      </footer>
+    </section>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
